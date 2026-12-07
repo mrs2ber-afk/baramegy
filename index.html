@@ -59,6 +59,8 @@
   .desc{margin:0;color:#54524A;font-size:14.5px;line-height:1.8}
   .facts{display:flex;flex-wrap:wrap;gap:6px;margin:0;padding:0;list-style:none}
   .facts li{font-size:12px;color:var(--muted);background:#F8F6EE;border:1px solid var(--line);border-radius:999px;padding:3px 10px;line-height:1.6}
+  .pins{margin:0;background:#F1F5E8;border:1px solid #D9E0C6;border-radius:12px;padding:9px 12px;font-size:13px;line-height:1.75;color:#3F4A28}
+  .pins b{font-weight:700;color:#2F3A1C}
   .actions{margin-top:auto;display:flex;align-items:center;gap:12px;padding-top:8px;flex-wrap:wrap}
   .btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;background:var(--olive);color:#fff;text-decoration:none;font-weight:600;font-size:15px;padding:11px 20px;border-radius:13px;min-height:46px}
   .btn:active{background:var(--olive-dark)}
@@ -155,15 +157,21 @@
     </article>
 
     <article class="card">
-      <div class="shot noimg">
-        <svg viewBox="0 0 24 24" fill="none" stroke="#ffffff" stroke-width="1.3" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-          <path d="M4 10.5 12 4l8 6.5"/><path d="M6 10v9h12v-9"/><path d="M10 19v-5h4v5"/>
-        </svg>
+      <div class="shot" data-gallery>
+        <img class="main" src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-home.jpg" alt="الشاشة الرئيسية لتطبيق الشقة" loading="lazy">
+      </div>
+      <div class="thumbs" data-gallery-thumbs>
+        <button class="thumb" type="button" aria-current="true" data-src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-home.jpg" data-alt="الشاشة الرئيسية"><img src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-home.jpg" alt="" loading="lazy"></button>
+        <button class="thumb" type="button" data-src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-lock.jpg" data-alt="شاشة القفل"><img src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-lock.jpg" alt="" loading="lazy"></button>
+        <button class="thumb" type="button" data-src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-expenses.jpg" data-alt="المصروفات"><img src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-expenses.jpg" alt="" loading="lazy"></button>
+        <button class="thumb" type="button" data-src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-custody.jpg" data-alt="العهدة"><img src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-custody.jpg" alt="" loading="lazy"></button>
+        <button class="thumb" type="button" data-src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-reports.jpg" data-alt="التقارير"><img src="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/apartment-reports.jpg" alt="" loading="lazy"></button>
       </div>
       <div class="body">
         <div class="head"><h2>تطبيق الشقة</h2><span class="ver">إصدار 1.2</span></div>
         <p class="desc">متابعة مصروفات تشطيب الشقة: العهدة مع الصديق، المصروفات بكل بند، أعمال التشطيب، والتقارير — ومزامنة بين الموبايلين بحساب واحد.</p>
         <ul class="facts"><li>أندرويد ٨ وأحدث</li><li>عهدة ومصروفات</li><li>تقارير</li><li>مزامنة سحابية</li></ul>
+        <p class="pins">رموز الدخول للتجربة: <b>المالك ١٢٣٤</b> · <b>المقاول / المسؤول ٥٦٧٨</b><br>غيّرها من الإعدادات بعد أول دخول.</p>
         <div class="actions">
           <a class="btn" href="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.1/MyApartment-1.2.0.apk" download>تحميل APK</a>
           <span class="size">٢٣.٦ ميجا</span>

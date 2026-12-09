@@ -4,19 +4,19 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta name="robots" content="index, follow, max-image-preview:large">
-<meta name="description" content="تطبيقات أندرويد من تطوير صابر مصطفى في مكان واحد: تطبيق الأذان (صدقة جارية)، ملفي الطبي، دفتر الديون، حاسبة فاتورة الكهرباء، تطبيق الشقة، شاشة العربية، ومعيد الاتصال. آخر إصدار من كل تطبيق مع صور من جواه وتحميل مباشر.">
+<meta name="description" content="تطبيقات أندرويد من تطوير صابر مصطفى في مكان واحد: ماتشاتي، ezz iptv، تطبيق الأذان (صدقة جارية)، ملفي الطبي، دفتر الديون، حاسبة فاتورة الكهرباء، تطبيق الشقة، شاشة العربية، ومعيد الاتصال. آخر إصدار من كل تطبيق مع صور من جواه وتحميل مباشر.">
 <link rel="canonical" href="https://mrs2ber-afk.github.io/baramegy/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="برامجي">
 <meta property="og:locale" content="ar_EG">
 <meta property="og:title" content="برامجي — تطبيقات صابر مصطفى">
-<meta property="og:description" content="تطبيقات أندرويد من تطوير صابر مصطفى في مكان واحد: تطبيق الأذان (صدقة جارية)، ملفي الطبي، دفتر الديون، حاسبة فاتورة الكهرباء، تطبيق الشقة، شاشة العربية، ومعيد الاتصال. آخر إصدار من كل تطبيق مع صور من جواه وتحميل مباشر.">
+<meta property="og:description" content="تطبيقات أندرويد من تطوير صابر مصطفى في مكان واحد: ماتشاتي، ezz iptv، تطبيق الأذان (صدقة جارية)، ملفي الطبي، دفتر الديون، حاسبة فاتورة الكهرباء، تطبيق الشقة، شاشة العربية، ومعيد الاتصال. آخر إصدار من كل تطبيق مع صور من جواه وتحميل مباشر.">
 <meta property="og:url" content="https://mrs2ber-afk.github.io/baramegy/">
 <meta property="og:image" content="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.0/adhan-home.png">
 <meta property="og:image:alt" content="الشاشة الرئيسية لتطبيق الأذان">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:title" content="برامجي — تطبيقات صابر مصطفى">
-<meta name="twitter:description" content="تطبيقات أندرويد من تطوير صابر مصطفى في مكان واحد: تطبيق الأذان (صدقة جارية)، ملفي الطبي، دفتر الديون، حاسبة فاتورة الكهرباء، تطبيق الشقة، شاشة العربية، ومعيد الاتصال. آخر إصدار من كل تطبيق مع صور من جواه وتحميل مباشر.">
+<meta name="twitter:description" content="تطبيقات أندرويد من تطوير صابر مصطفى في مكان واحد: ماتشاتي، ezz iptv، تطبيق الأذان (صدقة جارية)، ملفي الطبي، دفتر الديون، حاسبة فاتورة الكهرباء، تطبيق الشقة، شاشة العربية، ومعيد الاتصال. آخر إصدار من كل تطبيق مع صور من جواه وتحميل مباشر.">
 <meta name="twitter:image" content="https://github.com/mrs2ber-afk/baramegy/releases/download/v1.0/adhan-home.png">
 <title>برامجي — تطبيقات صابر مصطفى</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -48,6 +48,8 @@
   .shot img{width:100%;height:100%;object-fit:contain;display:block}
   .shot.noimg{display:grid;place-items:center;background:linear-gradient(135deg,#5C6B3C,#3F4A28)}
   .shot.noimg svg{width:30%;height:auto;opacity:.45}
+  .shot.icon{display:grid;place-items:center;padding:22px;background:#F3F0E6}
+  .shot.icon img{width:auto;height:100%;max-height:100%;border-radius:22%;box-shadow:0 6px 18px rgba(38,38,31,.16)}
   .thumbs{display:flex;gap:8px;padding:10px 14px 0;flex-wrap:wrap}
   .thumb{width:58px;height:38px;border-radius:9px;overflow:hidden;border:1px solid var(--line);padding:0;background:#F3F0E6;cursor:pointer;flex:0 0 auto}
   .thumb img{width:100%;height:100%;object-fit:cover;display:block}
@@ -92,6 +94,36 @@
   </header>
 
   <main class="grid">
+
+    <article class="card">
+      <div class="shot icon">
+        <img class="main" src="https://github.com/mrs2ber-afk/baramegy/releases/download/matshaty-1.1.1/matshaty-icon.png" alt="أيقونة تطبيق ماتشاتي" loading="lazy">
+      </div>
+      <div class="body">
+        <div class="head"><h2>ماتشاتي</h2><span class="ver">إصدار 1.1.1</span></div>
+        <p class="desc">مواعيد الماتشات والقناة الناقلة، ونتيجة ودقيقة حية للماتشات اللي شغالة دلوقتي، وتفاصيل كل ماتش.</p>
+        <ul class="facts"><li>مواعيد الماتشات</li><li>القناة الناقلة</li><li>نتيجة ودقيقة حية</li><li>تفاصيل كل ماتش</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/mrs2ber-afk/baramegy/releases/download/matshaty-1.1.1/Matshaty-1.1.1.apk" download>تحميل APK</a>
+          <span class="size">٢٧١ كيلو</span>
+        </div>
+      </div>
+    </article>
+
+    <article class="card">
+      <div class="shot icon">
+        <img class="main" src="https://github.com/mrs2ber-afk/baramegy/releases/download/ezz-iptv-3.2/ezz-iptv-icon.png" alt="أيقونة تطبيق ezz iptv" loading="lazy">
+      </div>
+      <div class="body">
+        <div class="head"><h2>ezz iptv</h2><span class="ver">إصدار 3.2</span></div>
+        <p class="desc">مشغّل IPTV عربي — تحطّ لينك M3U أو بيانات Xtream بتاعتك، وتتفرج على قنواتك بأقسام وبحث ومفضلة. التطبيق فاضي من جوه ومفيش أي قنوات أو لينك مدمج.</p>
+        <ul class="facts"><li>M3U وXtream</li><li>أقسام وبحث</li><li>مفضلة</li><li>فاضي من جوه</li></ul>
+        <div class="actions">
+          <a class="btn" href="https://github.com/mrs2ber-afk/baramegy/releases/download/ezz-iptv-3.2/Ezz-IPTV-3.2.apk" download>تحميل APK</a>
+          <span class="size">٧.٨ ميجا</span>
+        </div>
+      </div>
+    </article>
 
     <article class="card">
       <div class="shot" data-gallery>
@@ -270,7 +302,7 @@
   </div>
 
   <footer>
-    آخر تحديث: ٧ ديسمبر ٢٠٢٦ · تطبيقات من تطوير صابر مصطفى
+    آخر تحديث: ٩ ديسمبر ٢٠٢٦ · تطبيقات من تطوير صابر مصطفى
   </footer>
 
 </div>

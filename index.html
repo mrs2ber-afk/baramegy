@@ -49,7 +49,7 @@
   .shot.noimg{display:grid;place-items:center;background:linear-gradient(135deg,#5C6B3C,#3F4A28)}
   .shot.noimg svg{width:30%;height:auto;opacity:.45}
   .shot.icon{display:grid;place-items:center;padding:22px;background:#F3F0E6}
-  .shot.icon img{width:auto;height:100%;max-height:100%;border-radius:22%;box-shadow:0 6px 18px rgba(38,38,31,.16)}
+  .shot.icon img{position:absolute;top:50%;left:50%;transform:translate(-50%,-50%);width:auto;height:calc(100% - 44px);aspect-ratio:1;object-fit:contain;border-radius:22%;box-shadow:0 6px 18px rgba(38,38,31,.16)}
   .thumbs{display:flex;gap:8px;padding:10px 14px 0;flex-wrap:wrap}
   .thumb{width:58px;height:38px;border-radius:9px;overflow:hidden;border:1px solid var(--line);padding:0;background:#F3F0E6;cursor:pointer;flex:0 0 auto}
   .thumb img{width:100%;height:100%;object-fit:cover;display:block}
